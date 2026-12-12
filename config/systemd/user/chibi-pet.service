@@ -1,0 +1,14 @@
+[Unit]
+Description=Chibi Pet Desktop Overlay
+After=graphical-session.target
+
+[Service]
+Type=simple
+ExecStart=qs -c chibi-pet
+Restart=on-failure
+RestartSec=2
+StandardOutput=journal
+StandardError=journal
+
+[Install]
+WantedBy=default.target

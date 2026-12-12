@@ -1,0 +1,6 @@
+# Optional features; install in a dedicated virtual environment.
+aiohttp
+google-genai
+mcp
+Pillow
+websockets
